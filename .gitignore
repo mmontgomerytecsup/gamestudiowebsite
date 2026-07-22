@@ -9,11 +9,15 @@ __pycache__/
 *.so
 *.a
 *.out
+*.php~
 
 # Dependencies
+vendor/
 node_modules/
 venv/
 .venv/
+
+# Environment
 .env
 .env.local
 .env.*
@@ -22,6 +26,8 @@ venv/
 dist/
 build/
 target/
+
+# Logs
 *.log
 *.tmp
 *.swp
@@ -35,15 +41,31 @@ target/
 .coverage
 coverage/
 htmlcov/
+.phpunit.result.cache
+*.clover.xml
 
 # Caches
 .mypy_cache/
 .pytest_cache/
 .gradle/
+bootstrap/cache/*
+storage/bootstrap/cache/*
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Laravel
+composer.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+public/css/app.css
+public/js/app.js
+
+# Database
+database/seeders/*.php
+database/factories/*.php
 
 # Compressed files
 *.zip
