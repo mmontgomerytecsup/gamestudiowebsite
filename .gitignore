@@ -1,47 +1,53 @@
-# Laravel-specific ignores
+```
+# Dependencies
 vendor/
-node_modules/
-public/storage
-bootstrap/cache/
-storage/logs/
-storage/framework/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editor/IDE
-.vscode/
+# Logs
+*.log
+
+# IDE
 .idea/
-*.swp
-*.swo
+.vscode/
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
+# Tests
+.phpunit.result.cache
 
-# Build/compiled
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Coverage
+coverage/
+*.clover.xml
+*.html
 
-# Dependencies
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-build/
-dist/
+# Build artifacts
+composer.lock
+
+# Cache
+bootstrap/cache/*
+storage/bootstrap/cache/*
+
+# Compiled PHP
+*.php~
+*.swp
+
+# Database
+database/seeders/*.php
+database/factories/*.php
+
+# Assets
+public/css/app.css
+public/js/app.js
+
+# Laravel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+```
